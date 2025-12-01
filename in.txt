@@ -1,0 +1,3 @@
+https://cdn.pixabay.com/photo/2023/10/26/16/27/mountain-8343167_1280.jpg
+https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Image_created_with_a_neural_network_a_woman_with_long_hair_and_a_dog.png/640px-Image_created_with_a_neural_network_a_woman_with_long_hair_and_a_dog.png
+https://www.example.com/some/image/without_extension
